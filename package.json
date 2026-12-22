@@ -1,0 +1,17 @@
+{
+  "name": "sistema-contable-crc",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sistema contable web para empresas de servicio. Moneda: colones costarricenses (CRC).",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/accounting.test.js && node test/api.test.js"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "dependencies": {
+    "pg": "^8.16.3"
+  }
+}
